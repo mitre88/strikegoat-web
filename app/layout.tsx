@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Strike GOAT — Train like a champion. Analyzed by AI.",
     description:
       "Real-time LiDAR soccer technique analysis on iPhone Pro. 5 technique modes, AI coaching, skill scoring 0–100.",
-    url: "https://strikegoat.vercel.app",
+    url: "https://strikegoat-web.vercel.app",
     siteName: "Strike GOAT",
     images: [
       {
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
     follow: true,
   },
   alternates: {
-    canonical: "https://strikegoat.vercel.app",
+    canonical: "https://strikegoat-web.vercel.app",
   },
 };
 

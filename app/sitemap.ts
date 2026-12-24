@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const base = "https://strikegoat.vercel.app";
+  const base = "https://strikegoat-web.vercel.app";
 
   return [
     {
