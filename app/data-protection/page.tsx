@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMetadata } from "../metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/data-protection",
   title: "Data Protection Policy — Strike GOAT",
   description:
     "GDPR-compliant data protection policy for Strike GOAT. Data controller: Alex Mitre. All data is processed locally on-device.",
-};
+});
 
 function Nav() {
   return (
@@ -59,11 +60,11 @@ export default function DataProtectionPage() {
               <p><strong className="text-white">Alex Mitre</strong></p>
               <p className="mt-1">
                 Email:{" "}
-                <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] hover:underline">
+                <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] underline underline-offset-2">
                   vamosmexico2018.ahm@gmail.com
                 </a>
               </p>
-              <p className="mt-1 text-gray-500">
+              <p className="mt-1 text-gray-400">
                 For any data protection inquiries or to exercise your rights, contact us at
                 the email above.
               </p>
@@ -134,7 +135,7 @@ export default function DataProtectionPage() {
             </p>
 
             <div className="mt-4 overflow-hidden rounded-xl border border-[#1F1F1F]">
-              <table className="w-full text-xs">
+              <table className="w-full text-xs [overflow-wrap:anywhere] max-sm:[&_td]:px-1 max-sm:[&_th]:px-1">
                 <thead>
                   <tr className="border-b border-[#1F1F1F] bg-[#111111]">
                     <th className="px-4 py-3 text-left font-semibold text-white">Data Type</th>
@@ -218,13 +219,13 @@ export default function DataProtectionPage() {
                   key={item.article}
                   className="rounded-xl border border-[#1F1F1F] bg-[#111111] p-4"
                 >
-                  <div className="flex items-start gap-3">
+                  <div className="flex flex-col items-start gap-3 [overflow-wrap:anywhere] sm:flex-row">
                     <span className="mt-0.5 rounded-md bg-[#4ADE80]/10 px-2 py-0.5 text-[10px] font-bold text-[#4ADE80]">
                       {item.article}
                     </span>
                     <div>
                       <p className="font-semibold text-white">{item.right}</p>
-                      <p className="mt-1 text-gray-500">{item.how}</p>
+                      <p className="mt-1 text-gray-400">{item.how}</p>
                     </div>
                   </div>
                 </div>
@@ -299,7 +300,7 @@ export default function DataProtectionPage() {
               <p><strong className="text-white">Alex Mitre</strong></p>
               <p className="mt-1 text-gray-400">Data Controller / Developer</p>
               <p className="mt-1">
-                <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] hover:underline">
+                <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] underline underline-offset-2">
                   vamosmexico2018.ahm@gmail.com
                 </a>
               </p>
@@ -317,7 +318,7 @@ export default function DataProtectionPage() {
                 href="https://edpb.europa.eu/about-edpb/about-edpb/members_en"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#4ADE80] hover:underline"
+                className="text-[#4ADE80] underline underline-offset-2"
               >
                 edpb.europa.eu
               </a>
@@ -337,13 +338,13 @@ export default function DataProtectionPage() {
 
         {/* Footer links */}
         <div className="mt-16 flex flex-wrap gap-4 border-t border-[#1F1F1F] pt-8">
-          <Link href="/" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Home
           </Link>
-          <Link href="/privacy" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/privacy" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Privacy Policy
           </Link>
-          <Link href="/support" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/support" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Support
           </Link>
         </div>

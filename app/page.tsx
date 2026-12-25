@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 
 // ─── Navigation ─────────────────────────────────────────────────────────────
 
@@ -31,12 +30,13 @@ function Nav() {
             Privacy
           </Link>
         </div>
-        <a
-          href="#"
-          className="rounded-full bg-[#4ADE80] px-4 py-2 text-sm font-semibold text-black transition hover:bg-[#22C55E] active:scale-95"
+        <button
+          type="button"
+          disabled
+          className="rounded-full bg-[#4ADE80] px-4 py-2 text-sm font-semibold text-black cursor-not-allowed opacity-80"
         >
           Download
-        </a>
+        </button>
       </div>
     </nav>
   );
@@ -56,7 +56,7 @@ function Hero() {
       <div className="mx-auto max-w-5xl text-center">
         {/* Badge */}
         <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-[#4ADE80]/30 bg-[#4ADE80]/10 px-4 py-1.5">
-          <span className="h-2 w-2 rounded-full bg-[#4ADE80] animate-pulse" />
+          <span className="h-2 w-2 rounded-full bg-[#4ADE80] animate-pulse [animation-iteration-count:2]" />
           <span className="text-xs font-medium text-[#4ADE80]">iPhone Pro with LiDAR required</span>
         </div>
 
@@ -84,16 +84,17 @@ function Hero() {
 
         {/* CTA */}
         <div className="mt-10 flex flex-col items-center gap-4 sm:flex-row sm:justify-center">
-          <a
-            href="#"
-            className="group inline-flex items-center gap-3 rounded-2xl bg-[#4ADE80] px-8 py-4 text-base font-bold text-black transition-all hover:bg-[#22C55E] hover:scale-105 active:scale-95"
+          <button
+            type="button"
+            disabled
+            className="group inline-flex items-center gap-3 rounded-2xl bg-[#4ADE80] px-8 py-4 text-base font-bold text-black cursor-not-allowed opacity-80"
             style={{ boxShadow: "0 0 32px rgba(74,222,128,0.4)" }}
           >
             <svg className="h-6 w-6" viewBox="0 0 24 24" fill="currentColor">
               <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
             </svg>
             Download on App Store
-          </a>
+          </button>
           <a
             href="#features"
             className="inline-flex items-center gap-2 rounded-2xl border border-[#1F1F1F] px-8 py-4 text-base font-medium text-gray-300 transition-all hover:border-[#4ADE80]/40 hover:text-white"
@@ -127,7 +128,7 @@ function Hero() {
                 <div className="px-4 pb-6 pt-2">
                   {/* Header */}
                   <div className="mb-4 text-center">
-                    <p className="text-xs text-gray-500">Strike GOAT</p>
+                    <p className="text-xs text-gray-400">Strike GOAT</p>
                     <p className="mt-1 text-sm font-semibold text-white">Ball Strike Analysis</p>
                   </div>
 
@@ -200,8 +201,8 @@ function Hero() {
                       { label: "Balance", score: 82 },
                       { label: "Timing", score: 91 },
                     ].map((item) => (
-                      <div key={item.label} className="rounded-lg bg-[#111111] p-2 text-center" style={{ border: "1px solid #1F1F1F" }}>
-                        <p className="text-[9px] text-gray-500">{item.label}</p>
+                      <div key={item.label} className="rounded-lg bg-[#111111] py-2 text-center" style={{ border: "1px solid #1F1F1F" }}>
+                        <p className="text-[9px] text-gray-400">{item.label}</p>
                         <p className="mt-0.5 text-[11px] font-bold text-[#4ADE80]">{item.score}</p>
                       </div>
                     ))}
@@ -221,7 +222,7 @@ function Hero() {
 
             {/* Floating tip */}
             <div
-              className="absolute -left-4 bottom-1/4 max-w-[120px] rounded-2xl border border-[#1F1F1F] bg-[#111111] px-3 py-2"
+              className="absolute -left-4 bottom-[38%] max-w-[120px] rounded-2xl border border-[#1F1F1F] bg-[#111111] px-3 py-2"
               style={{ boxShadow: "0 0 20px rgba(0,0,0,0.5)" }}
             >
               <p className="text-[10px] font-medium text-[#4ADE80]">AI Tip</p>
@@ -368,7 +369,7 @@ function Features() {
                 {f.icon}
               </div>
               <h3 className="text-sm font-semibold text-white">{f.title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-gray-500">{f.description}</p>
+              <p className="mt-2 text-sm leading-relaxed text-gray-400">{f.description}</p>
             </div>
           ))}
         </div>
@@ -441,7 +442,7 @@ function Techniques() {
                 <span className="text-3xl">{t.emoji}</span>
                 <h3 className="text-lg font-bold text-white">{t.name}</h3>
               </div>
-              <p className="text-sm leading-relaxed text-gray-500">{t.description}</p>
+              <p className="text-sm leading-relaxed text-gray-400">{t.description}</p>
               <div className="mt-4 flex flex-wrap gap-2">
                 {t.metrics.map((m) => (
                   <span
@@ -510,7 +511,7 @@ function HowItWorks() {
                 <span className="text-xl font-black text-[#4ADE80]">{step.number}</span>
               </div>
               <h3 className="mb-3 text-lg font-bold text-white">{step.title}</h3>
-              <p className="text-sm leading-relaxed text-gray-500">{step.description}</p>
+              <p className="text-sm leading-relaxed text-gray-400">{step.description}</p>
             </div>
           ))}
         </div>
@@ -560,7 +561,7 @@ function SkillLevels() {
           {levels.map((level, i) => (
             <div
               key={i}
-              className="flex-1 rounded-2xl border p-4 transition-all hover:scale-105"
+              className="flex-1 rounded-2xl border p-4 transition-all motion-safe:hover:scale-105"
               style={{
                 borderColor: `${level.color}30`,
                 backgroundColor: `${level.color}08`,
@@ -572,7 +573,7 @@ function SkillLevels() {
               >
                 {level.label}
               </div>
-              <div className="text-sm text-gray-500">{level.range}</div>
+              <div className="text-sm text-gray-400">{level.range}</div>
             </div>
           ))}
         </div>
@@ -636,19 +637,19 @@ function Footer() {
               </div>
               <span className="font-bold text-white">Strike GOAT</span>
             </div>
-            <p className="mt-3 text-sm leading-relaxed text-gray-500">
+            <p className="mt-3 text-sm leading-relaxed text-gray-400">
               Train like a champion. Analyzed by AI. Real-time LiDAR soccer technique analysis for iPhone Pro.
             </p>
-            <p className="mt-4 text-xs text-gray-600">
+            <p className="mt-4 text-xs text-gray-400">
               Requires iPhone Pro with LiDAR. iOS 18.0+
             </p>
           </div>
 
           <div>
-            <h4 className="mb-4 text-xs font-semibold uppercase tracking-widest text-gray-400">
+            <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-gray-400">
               App
-            </h4>
-            <ul className="space-y-2 text-sm text-gray-500">
+            </h2>
+            <ul className="space-y-2 text-sm text-gray-400">
               <li><a href="#features" className="transition hover:text-[#4ADE80]">Features</a></li>
               <li><a href="#techniques" className="transition hover:text-[#4ADE80]">Techniques</a></li>
               <li><a href="#how-it-works" className="transition hover:text-[#4ADE80]">How it Works</a></li>
@@ -657,10 +658,10 @@ function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-4 text-xs font-semibold uppercase tracking-widest text-gray-400">
+            <h2 className="mb-4 text-xs font-semibold uppercase tracking-widest text-gray-400">
               Legal
-            </h4>
-            <ul className="space-y-2 text-sm text-gray-500">
+            </h2>
+            <ul className="space-y-2 text-sm text-gray-400">
               <li><Link href="/privacy" className="transition hover:text-[#4ADE80]">Privacy Policy</Link></li>
               <li><Link href="/data-protection" className="transition hover:text-[#4ADE80]">Data Protection</Link></li>
               <li>
@@ -673,10 +674,10 @@ function Footer() {
         </div>
 
         <div className="mt-10 flex flex-col items-center justify-between gap-4 border-t border-[#1F1F1F] pt-8 sm:flex-row">
-          <p className="text-xs text-gray-600">
+          <p className="text-xs text-gray-400">
             &copy; 2026 Alex Mitre. All rights reserved.
           </p>
-          <p className="text-xs text-gray-600">
+          <p className="text-xs text-gray-400">
             Strike Like the GOAT! &mdash; Version 1.0
           </p>
         </div>
@@ -691,12 +692,14 @@ export default function HomePage() {
   return (
     <div className="min-h-screen bg-[#0A0A0A]">
       <Nav />
-      <Hero />
-      <Features />
-      <Techniques />
-      <HowItWorks />
-      <SkillLevels />
-      <PrivacyCTA />
+      <main>
+        <Hero />
+        <Features />
+        <Techniques />
+        <HowItWorks />
+        <SkillLevels />
+        <PrivacyCTA />
+      </main>
       <Footer />
     </div>
   );

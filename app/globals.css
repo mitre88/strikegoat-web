@@ -14,8 +14,19 @@
   --muted: #9CA3AF;
 }
 
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition: none !important;
+    animation: none !important;
+  }
 }
 
 body {
@@ -56,7 +67,12 @@ body {
 
 .card-hover:hover {
   border-color: rgba(74, 222, 128, 0.3);
-  transform: translateY(-2px);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .card-hover:hover {
+    transform: translateY(-2px);
+  }
 }
 
 /* Scrollbar */

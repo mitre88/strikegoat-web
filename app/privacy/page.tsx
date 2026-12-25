@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMetadata } from "../metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/privacy",
   title: "Privacy Policy — Strike GOAT",
   description:
     "Strike GOAT privacy policy. We do not collect personal data. All analysis is on-device. No servers, no accounts, no tracking.",
-};
+});
 
 function Nav() {
   return (
@@ -62,7 +63,7 @@ export default function PrivacyPage() {
               <strong className="text-white">Developer:</strong> Alex Mitre
               <br />
               <strong className="text-white">Contact:</strong>{" "}
-              <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] hover:underline">
+              <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] underline underline-offset-2">
                 vamosmexico2018.ahm@gmail.com
               </a>
             </p>
@@ -222,7 +223,7 @@ export default function PrivacyPage() {
                 href="https://www.apple.com/legal/privacy/"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="text-[#4ADE80] hover:underline"
+                className="text-[#4ADE80] underline underline-offset-2"
               >
                 apple.com/legal/privacy
               </a>
@@ -291,24 +292,24 @@ export default function PrivacyPage() {
               <p><strong className="text-white">Alex Mitre</strong></p>
               <p className="mt-1">
                 Email:{" "}
-                <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] hover:underline">
+                <a href="mailto:vamosmexico2018.ahm@gmail.com" className="text-[#4ADE80] underline underline-offset-2">
                   vamosmexico2018.ahm@gmail.com
                 </a>
               </p>
-              <p className="mt-1 text-gray-500">Response time: within 48 hours</p>
+              <p className="mt-1 text-gray-400">Response time: within 48 hours</p>
             </div>
           </section>
         </div>
 
         {/* Footer links */}
         <div className="mt-16 flex flex-wrap gap-4 border-t border-[#1F1F1F] pt-8">
-          <Link href="/" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Home
           </Link>
-          <Link href="/data-protection" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/data-protection" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Data Protection Policy
           </Link>
-          <Link href="/support" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/support" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Support
           </Link>
         </div>
