@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
+import { socialImages } from "./metadata";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://strikegoat-web.vercel.app"),
   title: "Strike GOAT — Train like a champion. Analyzed by AI.",
   description:
     "Strike GOAT uses your iPhone's LiDAR sensor and ARKit to analyze your soccer technique in real time. Get instant AI-powered feedback on your form, balance, and timing.",
@@ -21,14 +23,7 @@ export const metadata: Metadata = {
       "Real-time LiDAR soccer technique analysis on iPhone Pro. 5 technique modes, AI coaching, skill scoring 0–100.",
     url: "https://strikegoat-web.vercel.app",
     siteName: "Strike GOAT",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "Strike GOAT — Soccer Technique Analyzer",
-      },
-    ],
+    images: socialImages,
     locale: "en_US",
     type: "website",
   },

@@ -1,11 +1,12 @@
-import type { Metadata } from "next";
 import Link from "next/link";
+import { pageMetadata } from "../metadata";
 
-export const metadata: Metadata = {
+export const metadata = pageMetadata({
+  path: "/support",
   title: "Support — Strike GOAT",
   description:
     "Get help with Strike GOAT. FAQ, troubleshooting, and contact information. We respond within 48 hours.",
-};
+});
 
 function Nav() {
   return (
@@ -98,7 +99,7 @@ export default function SupportPage() {
             { label: "Device Required", value: "iPhone Pro" },
           ].map((item) => (
             <div key={item.label} className="card rounded-xl p-4 text-center">
-              <p className="text-xs text-gray-500">{item.label}</p>
+              <p className="text-xs text-gray-400">{item.label}</p>
               <p className="mt-1 text-base font-bold text-white">{item.value}</p>
             </div>
           ))}
@@ -116,7 +117,7 @@ export default function SupportPage() {
                 <summary className="flex cursor-pointer items-start justify-between gap-4 p-5 text-sm font-semibold text-white marker:hidden list-none">
                   <span>{faq.q}</span>
                   <svg
-                    className="mt-0.5 h-5 w-5 flex-shrink-0 text-gray-500 transition-transform group-open:rotate-180"
+                    className="mt-0.5 h-5 w-5 flex-shrink-0 text-gray-400 transition-transform group-open:rotate-180"
                     fill="none"
                     viewBox="0 0 24 24"
                     stroke="currentColor"
@@ -159,16 +160,16 @@ export default function SupportPage() {
           </p>
           <a
             href="mailto:vamosmexico2018.ahm@gmail.com"
-            className="mt-6 inline-flex items-center gap-2 rounded-xl bg-[#4ADE80] px-6 py-3 text-sm font-bold text-black transition hover:bg-[#22C55E] active:scale-95"
+            className="mt-6 inline-flex max-w-full items-center gap-2 rounded-xl [overflow-wrap:anywhere] bg-[#4ADE80] px-6 py-3 text-sm font-bold text-black transition hover:bg-[#22C55E] motion-safe:active:scale-95"
           >
-            <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+            <svg className="h-4 w-4 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
               <path strokeLinecap="round" strokeLinejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
             </svg>
             vamosmexico2018.ahm@gmail.com
           </a>
-          <p className="mt-3 text-xs text-gray-500">Response time: within 48 hours</p>
+          <p className="mt-3 text-xs text-gray-400">Response time: within 48 hours</p>
 
-          <div className="mt-6 flex flex-col gap-1 text-xs text-gray-600">
+          <div className="mt-6 flex flex-col gap-1 text-xs text-gray-400">
             <p>When contacting support, please include:</p>
             <p>Your iPhone model &middot; iOS version &middot; App version (1.0) &middot; Description of the issue</p>
           </div>
@@ -176,13 +177,13 @@ export default function SupportPage() {
 
         {/* Footer links */}
         <div className="mt-16 flex flex-wrap gap-4 border-t border-[#1F1F1F] pt-8">
-          <Link href="/" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Home
           </Link>
-          <Link href="/privacy" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/privacy" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Privacy Policy
           </Link>
-          <Link href="/data-protection" className="text-sm text-gray-500 transition hover:text-[#4ADE80]">
+          <Link href="/data-protection" className="text-sm text-gray-400 transition hover:text-[#4ADE80]">
             Data Protection
           </Link>
         </div>
