@@ -54,7 +54,7 @@ const structuredData = {
   applicationCategory: "SportsApplication",
   offers: {
     "@type": "Offer",
-    price: "0",
+    price: "2.99",
     priceCurrency: "USD",
   },
   author: {
